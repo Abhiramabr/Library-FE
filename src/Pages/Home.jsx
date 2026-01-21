@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { addBook, deleteBook, editBook, getBooks } from '../services/allAPI'
+import { addBook, deleteBook, editBook, getBooks } from '../services/allApi'
 
 const Home = () => {
 
@@ -28,7 +28,7 @@ const Home = () => {
     }
   }
 
-  
+
   const addClick = async () => {
     try {
       let apiResponse = await addBook(formData)
